@@ -10,7 +10,7 @@ def create_app():
         static_folder='../static'
     )
 
-    app.config['SECRET_KEY'] = 'your-secret-key'
+    app.config['SECRET_KEY'] = 'a21925c424d011e7e95ca0f26050cb49'
     app.config['SQLALCHEMY_DATABASE_URI'] = 'sqlite:///todo.db'
     app.config['SQLALCHEMY_TRACK_MODIFICATIONS'] = False
 
